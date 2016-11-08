@@ -43,7 +43,8 @@ Extrai deste arquivo a interface do servidor e renomeie de acordo com o nome do 
 
 Ex.: IGinfesHomService, IDSFService
 
-Na class do service cliente que você criou vamos fazer as seguintes alterações.
+Na class do service cliente que você criou vamos fazer as seguintes alterações:
+
 1. A classe agora vai herdar da classe DFeWebserviceBase, como parametro passe a interface que você extraiu
 1. A classe vai implementar a interface que você extraiu
 1. Implementar constructor padrão da classe vide DSFServiceClient.

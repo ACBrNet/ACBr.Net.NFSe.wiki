@@ -14,7 +14,7 @@ Todos este itens você consegue na pagina da prefeitura ou na do provedor.
 Para iniciar devemos criar uma pasta para o servidor dentro da pasta provider, isto mantem a organização do código.
 Adicionamos uma nova classe com a seguinte nomenclatura ProviderNomeProvedor.
 Ex.: ProviderGinfes
-Esta classe tem que obrigatoriamente herda da classe provider base e tem que ter um constructors com os seguintes parametros.
+Esta classe tem que obrigatoriamente herda da classe ProviderBase e tem que ter um constructors com os seguintes parametros.
 
 ``public ProviderGinfes(ConfiguracoesNFSe config, MunicipioNFSe municipio) : base(config, municipio)``
 ``{``

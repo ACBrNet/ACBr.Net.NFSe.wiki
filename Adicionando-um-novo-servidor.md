@@ -35,5 +35,16 @@ Se a o provedor tiver diferenças entre cidades ou entre ambientes usar a seguin
 
 Ex.: GinfesHomServiceClient
 
+Agora que já sabemos qual vai ser o nome da classe vamos extrair do wsdl a interface de comunicação, para isso é necessário acessar o endereço do wsdl do servidor, você acessa no nvageador a url do wsdl e quando carregar a pagina você copia todos os dados e salvo no seu disco, você simplesmente seleciona tudo que esta na tela abre o novo arquivo de texto cola o conteúdo e salva com extensão wsdl.
+Agora abre o Visual Studio e clique com o botão direito do mouse e vai em Add Service Reference.., na tela que abrir selecione o WSDL e clique em GO embaixo vai mostrar os dados da interface clique em ok e você vera que ser adiciona uma pasta com um servicereference dentro.
+Agora no explorer vá até esta nova pasta la dentro você vera uns arquivo de copie este arquivo apenas para dentro da pasta do seu provedor e adicione ele no projeto, apos adicionar apagar o service reference adicionado.
+Abre o arquivo que acabamos de adicionar no projeto la dentro você vera a interface de comunicação com o servidor e as classe que serão necessária para comunicação, nem sempre geram estas classe vai depende de cada servidor.
+Extrai deste arquivo a interface do servidor e renomeie de acordo com o nome do serviceclient
 
+Ex.: IGinfesHomService, IDSFService
+
+Na class do service cliente que você criou vamos fazer as seguintes alterações.
+1. A classe agora vai herdar da classe DFeWebserviceBase, como parametro passe a interface que você extraiu
+1. A classe vai implementar a interface que você extraiu
+1. Implementar constructor padrão da classe vide DSFServiceClient.
 

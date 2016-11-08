@@ -49,3 +49,6 @@ Na class do service cliente que você criou vamos fazer as seguintes alteraçõe
 1. A classe vai implementar a interface que você extraiu
 1. Implementar constructor padrão da classe vide DSFServiceClient.
 
+#Finalizando
+
+Agora que você já possui as duas classes resta apenas implementar as mesma, ou seja implementar os metodos do Provider de acordo com o seu servidor e impementar os métodos da interface do cliente lembrando que no arquivo de referencia tem uma implementação basica do client, você pode usar o mesmo desde que arrume para ficar no padrão utilizado.

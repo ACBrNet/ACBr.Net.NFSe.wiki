@@ -31,7 +31,7 @@ A classe ServiceCliente também tem uma nomemclatura a ser seguida se a mesma fo
 
 Ex.: DSFServiceClient
 
-Se a o provedor tiver diferenças entre cidades ou entre ambientes usar a seguinte nomemclatura "NomeProvedor"+CodigoIBGE+Ambiente(Hom/Prod)+ServiceClient. 
+Se a o provedor tiver diferenças entre cidades ou entre ambientes usar a seguinte nomemclatura "NomeProvedor"+CodigoIBGE(Apenas Se tiver diferenças por município)+Ambiente(Hom/Prod)+ServiceClient. 
 
 Ex.: GinfesHomServiceClient
 
